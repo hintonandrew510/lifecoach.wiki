@@ -9,3 +9,7 @@ brandon.reiniger@gmail.com
 Min (Hyeonmin Park)
 hyeonminpark1306@gmail.com
 919 376 5110
+
+Michelle Thomas
+mickiethomas2@yahoo.com
+919-803-8267
