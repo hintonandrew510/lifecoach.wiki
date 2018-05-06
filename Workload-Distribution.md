@@ -1,8 +1,8 @@
 Workload Distribution
 
-Michelle - Editing Content/Copy
-Marc - About Page
-Jeanette - Home Page/Navigation
-Hans - Career Coaching/Speaking & Testimonials
-Min - Contact
-Brandon - Passion Test & Rates
+Michelle - Editing Content/Copy <br>
+Marc - About Page <br>
+Jeanette - Home Page/Navigation <br>
+Hans - Career Coaching/Speaking & Testimonials <br>
+Min - Contact <br>
+Brandon - Passion Test & Rates <br>
